@@ -1,0 +1,5 @@
+Test ID,Test Case,Expected Result,Observed Result,Status,Evidence / Notes
+TC01,Baseline KPI reconciliation,"Net Sales 734,120; Gross Profit 257,901.32; Margin 35.13%; Return Rate 7.94%",Matches Task 02 after date/price cleaning and excluding returned transactions from sales/profit,PASS,Python pandas independent calculation
+TC02,"January subset, all regions",KPIs reconcile to manually calculated January subset,"January Net Sales 141,950; Gross Profit 50,155.48; 98 eligible records, 8 returned; Return Rate 8.16%",PASS,Manual subset from source rows
+TC03,No data month 2026-06,Sales/profit zero; ratio KPIs zero,SUMIFS yield zero and IFERROR returns zero for no matching month,PASS,No June data; workbook dropdown can be temporarily extended for this test
+TC04,Reset Month and Region to All,Baseline KPIs restored,All/All returns Task 02 reconciliation figures,PASS,Dashboard filter reset check

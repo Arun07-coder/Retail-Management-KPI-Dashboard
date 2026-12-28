@@ -1,0 +1,4 @@
+test_id,scenario,expected_net_sales,observed_net_sales,difference,status,evidence
+TC01,All months + All regions,813950.0,813950.0,0,PASS,Full source-derived aggregate baseline
+TC02,Region = North; Month = All,199980.0,199980.0,0,PASS,Source subset rows for North
+TC03,Region = North; Month = 2026-05,23080.0,23080.0,0,PASS,Source subset calculation; verifies combined month and region filter
